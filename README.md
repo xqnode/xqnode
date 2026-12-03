@@ -1,13 +1,6 @@
 # Hi，我是程序员青戈 👋
 
-专注 **AI 应用开发与 Agent 工程实践**（Python / FastAPI / LangGraph / PostgreSQL），日常做开源工具、写技术教程与视频。
-
-## 开源项目
-
-- **[codex-zh-CN](https://github.com/xqnode/codex-zh-CN)** — Windows 版 Codex Desktop 简体中文语言包与一键安装脚本
-- **[codex-helper](https://github.com/xqnode/codex-helper)** — Codex Desktop 轻量托盘代理，一键切换国产大模型 API
-- **[claude-code-helper](https://github.com/xqnode/claude-code-helper)** — Claude Code 桌面版轻量代理，支持接入国产大模型
-- **[formal-docs](https://github.com/xqnode/formal-docs)** — 面向中文技术文档的 AI 改写与自动检查 Skill
+专注 **AI 应用开发与 Agent 工程实践**（Python / FastAPI / LangGraph / PostgreSQL），日常做实战项目、写工程教程与技术视频。
 
 ## 技术笔记与站点
 
