@@ -10,6 +10,10 @@
 - **[AI 应用开发面试题](https://ai.codenice.cn/interview)**：RAG、Agent、LangGraph、MCP 工程高频题与追问解析
 - **免费实战项目**：[校园课程智能助手](https://ai.codenice.cn/free/campus-course-agent)（FastMCP + ReAct + RAG）、[智能实验室预约系统](https://ai.codenice.cn/free/ai-smart-lab-booking)（LangGraph + RAG）
 
+## 开源贡献
+
+- **[bytedance/deer-flow#8966](https://github.com/bytedance/deer-flow/pull/8966)**（Merged · `2.3.0`）：修复官方 OpenAI 路由下 GPT-6 模型未过滤不支持采样参数的问题
+
 ## 常用技术栈
 
 `Python` · `FastAPI` · `LangGraph` · `PostgreSQL` · `pgvector` · `TypeScript` · `Next.js` · `React` · `Vue 3`
