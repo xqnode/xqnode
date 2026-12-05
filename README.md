@@ -8,7 +8,7 @@
 
 - **[开发基础教程](https://ai.codenice.cn/tutorials)**：Python、HTTP、SQL、FastAPI 到大模型应用开发，配套可跑代码
 - **[AI 应用开发面试题](https://ai.codenice.cn/interview)**：RAG、Agent、LangGraph、MCP 工程高频题与追问解析
-- **免费实战项目**：[校园课程智能助手](https://ai.codenice.cn/free/campus-course-agent)（FastMCP + ReAct + RAG）、[智能实验室预约系统](https://ai.codenice.cn/free/ai-smart-lab-booking)（LangGraph + RAG）
+- **企业级实战项目**：[电商数据分析 Agent 系统](https://ai.codenice.cn/courses/ecom-analysis-agent)（LangGraph 多 Agent + NL2SQL + 混合 RAG + FastMCP + 评测）、[智能供应链协同 Agent 平台](https://ai.codenice.cn/courses/supply-chain-agent)（多模态读图 + LangGraph 持久化 + pgvector + MCP）
 
 ## 开源贡献
 
