@@ -14,10 +14,6 @@
 
 - **[bytedance/deer-flow#8966](https://github.com/bytedance/deer-flow/pull/8966)**（Merged · `2.3.0`）：修复官方 OpenAI 路由下 GPT-6 模型未过滤不支持采样参数的问题
 
-## 常用技术栈
-
-`Python` · `FastAPI` · `LangGraph` · `PostgreSQL` · `pgvector` · `TypeScript` · `Next.js` · `React` · `Vue 3`
-
 ---
 
 [青戈AI小栈](https://ai.codenice.cn/) · [B 站：程序员青戈](https://space.bilibili.com/402779077) · 微信公众号：程序员青戈
