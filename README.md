@@ -9,7 +9,7 @@
 - **[开发基础教程](https://ai.codenice.cn/tutorials)**：Python、HTTP、SQL、FastAPI 到大模型应用开发，配套可跑代码
 - **[AI 应用开发面试题](https://ai.codenice.cn/interview)**：RAG、Agent、LangGraph、MCP 工程高频题与追问解析
 - **企业级实战项目**：
-  - **[电商数据分析 Agent 系统](https://ai.codenice.cn/courses/ecom-analysis-agent)**：LangGraph 多 Agent · SQLGlot AST 受约束 NL2SQL · 多模态 RAG · \interrupt()\ 人工确认与幂等写库 · 全链路评测
+  - **[电商数据分析 Agent 系统](https://ai.codenice.cn/courses/ecom-analysis-agent)**：LangGraph 多 Agent · SQLGlot AST 受约束 NL2SQL · 多模态 RAG · `interrupt()` 人工确认与幂等写库 · 全链路评测
   - **[智能供应链协同 Agent 平台](https://ai.codenice.cn/courses/supply-chain-agent)**：多模态单据解析 · LangGraph 跨时间长任务断点续跑 · 崩溃恢复与并发防重 · 权限隔离 MCP · 量化评测与降本
 
 ## 开源贡献
