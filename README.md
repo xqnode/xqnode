@@ -11,6 +11,7 @@
 - **企业级实战项目**：
   - **[电商数据分析 Agent 系统](https://ai.codenice.cn/courses/ecom-analysis-agent)**：LangGraph 多 Agent · SQLGlot AST 受约束 NL2SQL · 多模态 RAG · `interrupt()` 人工确认与幂等写库 · 全链路评测
   - **[智能供应链协同 Agent 平台](https://ai.codenice.cn/courses/supply-chain-agent)**：多模态单据解析 · LangGraph 跨时间长任务断点续跑 · 崩溃恢复与并发防重 · 权限隔离 MCP · 量化评测与降本
+  - **[企业级 AI 知识库平台](https://ai.codenice.cn/courses/anchorkb)**：Hybrid RAG + GraphRAG + LLM Wiki + Agentic RAG · PDF 原页坐标溯源 · SQL 级权限硬隔离 · 四档消融评测与实时遥测
 
 ## 开源贡献
 
