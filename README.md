@@ -15,8 +15,6 @@
 
 ## 开源贡献
 
-- **[bytedance/deer-flow#8966](https://github.com/bytedance/deer-flow/pull/8966)**（Merged · `2.3.0`）：修复官方 OpenAI 路由下 GPT-6 模型未过滤不支持采样参数的问题
-
 <!-- OSS-PRS:START -->
 <details open>
 <summary><strong>全部已合入外部开源 PR</strong></summary>
