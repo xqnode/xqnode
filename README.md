@@ -19,14 +19,14 @@
 
 <!-- OSS-PRS:START -->
 <details open>
-<summary><strong>全部已合入外部开源 PR</strong>（共 4 条 · 覆盖 3 个仓库 · GitHub Actions 自动同步）</summary>
+<summary><strong>全部已合入外部开源 PR</strong></summary>
 
 | 仓库 | Star | PR | 合入日期 |
 | :--- | ---: | :--- | :---: |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | ★87.7k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721) fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss | 2026-12-07 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★86.3k | [#8983](https://github.com/bytedance/deer-flow/pull/8983) fix(wizard): route MiniMax presets through PatchedChatMiniMax | 2026-12-07 |
-| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.4k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560) fix(tracing): identify minimax provider from openai-compatible base_url | 2026-12-07 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ★86.3k | [#8966](https://github.com/bytedance/deer-flow/pull/8966) fix(models): strip GPT-6 sampling params on all official OpenAI routes | 2026-12-05 |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★87.7k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721) fix(hired-wall-build): prevent story double-escaping on rebuild and… | 2026&#8209;12&#8209;07 |
+| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.3k | [#8983](https://github.com/bytedance/deer-flow/pull/8983) fix(wizard): route MiniMax presets through PatchedChatMiniMax | 2026&#8209;12&#8209;07 |
+| [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.4k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560) fix(tracing): identify minimax provider from openai-compatible base… | 2026&#8209;12&#8209;07 |
+| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.3k | [#8966](https://github.com/bytedance/deer-flow/pull/8966) fix(models): strip GPT-6 sampling params on all official OpenAI rou… | 2026&#8209;12&#8209;05 |
 
 </details>
 <!-- OSS-PRS:END -->

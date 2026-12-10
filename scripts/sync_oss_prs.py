@@ -131,31 +131,35 @@ def format_stars(stars: int) -> str:
     return f"★{stars}"
 
 
-def escape_md_cell(text: str) -> str:
+def escape_md_cell(text: str, max_len: int = 68) -> str:
     cleaned = re.sub(r"\s+", " ", text).strip()
     cleaned = cleaned.replace("|", "\\|")
-    if len(cleaned) > 84:
-        cleaned = cleaned[:83].rstrip() + "…"
+    if len(cleaned) > max_len:
+        cleaned = cleaned[: max_len - 1].rstrip() + "…"
     return cleaned
+
+
+def nowrap_hyphens(text: str) -> str:
+    return text.replace("-", "&#8209;")
 
 
 def render_section(prs: list[dict[str, Any]]) -> str:
     if not prs:
         return "_暂无已合入的外部公开 PR。_"
 
-    repo_count = len({p["repo"] for p in prs})
     open_attr = " open" if len(prs) <= 10 else ""
     lines = [
         f"<details{open_attr}>",
-        f"<summary><strong>全部已合入外部开源 PR</strong>（共 {len(prs)} 条 · 覆盖 {repo_count} 个仓库 · GitHub Actions 自动同步）</summary>",
+        "<summary><strong>全部已合入外部开源 PR</strong></summary>",
         "",
         "| 仓库 | Star | PR | 合入日期 |",
         "| :--- | ---: | :--- | :---: |",
     ]
     for pr in prs:
-        repo_link = f"[{pr['repo']}]({pr['repo_url']})"
+        repo_link = f"[{nowrap_hyphens(pr['repo'])}]({pr['repo_url']})"
         pr_link = f"[#{pr['number']}]({pr['url']}) {escape_md_cell(pr['title'])}"
-        lines.append(f"| {repo_link} | {format_stars(pr['stars'])} | {pr_link} | {pr['merged_at']} |")
+        merged_date = nowrap_hyphens(pr["merged_at"])
+        lines.append(f"| {repo_link} | {format_stars(pr['stars'])} | {pr_link} | {merged_date} |")
     lines.append("")
     lines.append("</details>")
     return "\n".join(lines)
