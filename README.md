@@ -21,10 +21,11 @@
 
 | 仓库 | Star | PR | 合入日期 |
 | :--- | ---: | :--- | :---: |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★87.7k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721) fix(hired-wall-build): prevent story double-escaping on rebuild and… | 2026&#8209;12&#8209;07 |
-| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.3k | [#8983](https://github.com/bytedance/deer-flow/pull/8983) fix(wizard): route MiniMax presets through PatchedChatMiniMax | 2026&#8209;12&#8209;07 |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★4.9k | [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071) fix(security): collapse internal whitespace in shell allow-rule ris… | 2026&#8209;12&#8209;10 |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★87.9k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721) fix(hired-wall-build): prevent story double-escaping on rebuild and… | 2026&#8209;12&#8209;07 |
+| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8983](https://github.com/bytedance/deer-flow/pull/8983) fix(wizard): route MiniMax presets through PatchedChatMiniMax | 2026&#8209;12&#8209;07 |
 | [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.4k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560) fix(tracing): identify minimax provider from openai-compatible base… | 2026&#8209;12&#8209;07 |
-| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.3k | [#8966](https://github.com/bytedance/deer-flow/pull/8966) fix(models): strip GPT-6 sampling params on all official OpenAI rou… | 2026&#8209;12&#8209;05 |
+| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8966](https://github.com/bytedance/deer-flow/pull/8966) fix(models): strip GPT-6 sampling params on all official OpenAI rou… | 2026&#8209;12&#8209;05 |
 
 </details>
 <!-- OSS-PRS:END -->
