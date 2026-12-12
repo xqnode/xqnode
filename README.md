@@ -16,18 +16,26 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-<details open>
-<summary><strong>全部已合入外部开源 PR</strong></summary>
+已向 **5** 个外部开源项目合入 **7** 个 PR：
 
-| 仓库 | Star | PR | 合入日期 |
-| :--- | ---: | :--- | :---: |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4331](https://github.com/zhayujie/CowAgent/pull/4331) fix(vision): route OpenAICompatibleBot.call_vision through _get_htt… | 2026&#8209;12&#8209;12 |
-| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4330](https://github.com/zhayujie/CowAgent/pull/4330) fix(skills): reject skill names resolving to the skills root | 2026&#8209;12&#8209;12 |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★4.9k | [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071) fix(security): collapse internal whitespace in shell allow-rule ris… | 2026&#8209;12&#8209;10 |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.1k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721) fix(hired-wall-build): prevent story double-escaping on rebuild and… | 2026&#8209;12&#8209;07 |
-| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8983](https://github.com/bytedance/deer-flow/pull/8983) fix(wizard): route MiniMax presets through PatchedChatMiniMax | 2026&#8209;12&#8209;07 |
-| [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.5k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560) fix(tracing): identify minimax provider from openai-compatible base… | 2026&#8209;12&#8209;07 |
-| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8966](https://github.com/bytedance/deer-flow/pull/8966) fix(models): strip GPT-6 sampling params on all official OpenAI rou… | 2026&#8209;12&#8209;05 |
+| 开源项目 | Star | 已合入 PR |
+| :--- | ---: | :--- |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.1k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
+| [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4331](https://github.com/zhayujie/CowAgent/pull/4331 "fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config") · [#4330](https://github.com/zhayujie/CowAgent/pull/4330 "fix(skills): reject skill names resolving to the skills root") |
+| [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.5k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.0k | [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
+
+<details>
+<summary>查看全部 7 条 PR 完整明细</summary>
+
+- `2026-12-12` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4331](https://github.com/zhayujie/CowAgent/pull/4331) — fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config
+- `2026-12-12` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4330](https://github.com/zhayujie/CowAgent/pull/4330) — fix(skills): reject skill names resolving to the skills root
+- `2026-12-10` **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071) — fix(security): collapse internal whitespace in shell allow-rule risk checks
+- `2026-12-07` **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** [#8721](https://github.com/career-ops-hq/career-ops/pull/8721) — fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss
+- `2026-12-07` **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** [#8983](https://github.com/bytedance/deer-flow/pull/8983) — fix(wizard): route MiniMax presets through PatchedChatMiniMax
+- `2026-12-07` **[agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)** [#4560](https://github.com/agentscope-ai/agentscope/pull/4560) — fix(tracing): identify minimax provider from openai-compatible base_url
+- `2026-12-05` **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** [#8966](https://github.com/bytedance/deer-flow/pull/8966) — fix(models): strip GPT-6 sampling params on all official OpenAI routes
 
 </details>
 <!-- OSS-PRS:END -->
