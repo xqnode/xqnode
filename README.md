@@ -13,22 +13,39 @@
   - **[智能供应链协同 Agent 平台](https://ai.codenice.cn/courses/supply-chain-agent)**：多模态单据解析 · LangGraph 跨时间长任务断点续跑 · 崩溃恢复与并发防重 · 权限隔离 MCP · 量化评测与降本
   - **[企业级 AI 知识库平台](https://ai.codenice.cn/courses/anchorkb)**：Hybrid RAG + GraphRAG + LLM Wiki + Agentic RAG · PDF 原页坐标溯源 · SQL 级权限硬隔离 · 四档消融评测与实时遥测
 
+## 开源 Agent Skills
+
+零依赖本地运行，支持通过 `npx skills add xqnode/<repo> -g` 一键安装（兼容 Claude Code / Codex / Cursor / Antigravity）：
+
+- **[agent-rag-preflight](https://github.com/xqnode/agent-rag-preflight)**：面向 AI Agent 与 RAG 应用的生产上线准入体检 Skill（两段式 AST 预扫 + 宿主语义复核 + 离线单文件 HTML 报告 · [3 大高星仓实审画廊](https://github.com/xqnode/agent-rag-preflight/blob/main/gallery/README.md)）
+- **[ai-project-grill](https://github.com/xqnode/ai-project-grill)**：AI 应用工程化代码审计、简历逐句测谎与 L1→L3 模拟面试拷打 Skill
+- **[gh-evidence](https://github.com/xqnode/gh-evidence)**：零依赖 GitHub 仓库发现与已合入 PR 工程取证 CLI / Skill
+- **[tech-blog-writer](https://github.com/xqnode/tech-blog-writer)**：去 AI 味中文技术博文写作与机械体检 Skill
+
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **5** 个外部开源项目合入 **7** 个 PR：
+已向 **8** 个外部开源项目合入 **12** 个 PR：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.1k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.2k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4331](https://github.com/zhayujie/CowAgent/pull/4331 "fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config") · [#4330](https://github.com/zhayujie/CowAgent/pull/4330 "fix(skills): reject skill names resolving to the skills root") |
+| [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.3k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.1k | [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") · [#5183](https://github.com/HKUDS/LightRAG/pull/5183 "fix(parser): flatten line breaks in MinerU HTML tables") · [#5177](https://github.com/HKUDS/LightRAG/pull/5177 "fix(parser): guard SVG dimension parsing and pre-render pixel budget") |
 | [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.5k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
+| [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★33.9k | [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.0k | [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
 
 <details>
-<summary>查看全部 7 条 PR 完整明细</summary>
+<summary>查看全部 12 条 PR 完整明细</summary>
 
+- `2026-12-13` **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348) — fix(session): scan all project transcripts for named project filters in friction reports
+- `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5186](https://github.com/HKUDS/LightRAG/pull/5186) — fix(zhipu): reject reasoning-only completions when enable_cot=True
+- `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5183](https://github.com/HKUDS/LightRAG/pull/5183) — fix(parser): flatten line breaks in MinerU HTML tables
+- `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5177](https://github.com/HKUDS/LightRAG/pull/5177) — fix(parser): guard SVG dimension parsing and pre-render pixel budget
+- `2026-12-13` **[Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466) — fix(runtime): do not leak stale lifecycle_outcome into active run-state
 - `2026-12-12` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4331](https://github.com/zhayujie/CowAgent/pull/4331) — fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config
 - `2026-12-12` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4330](https://github.com/zhayujie/CowAgent/pull/4330) — fix(skills): reject skill names resolving to the skills root
 - `2026-12-10` **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071) — fix(security): collapse internal whitespace in shell allow-rule risk checks
