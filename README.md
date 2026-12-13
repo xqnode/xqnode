@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **8** 个外部开源项目合入 **12** 个 PR：
+已向 **8** 个外部开源项目合入 **13** 个 PR：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
@@ -33,15 +33,16 @@
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4331](https://github.com/zhayujie/CowAgent/pull/4331 "fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config") · [#4330](https://github.com/zhayujie/CowAgent/pull/4330 "fix(skills): reject skill names resolving to the skills root") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.3k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.1k | [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") · [#5183](https://github.com/HKUDS/LightRAG/pull/5183 "fix(parser): flatten line breaks in MinerU HTML tables") · [#5177](https://github.com/HKUDS/LightRAG/pull/5177 "fix(parser): guard SVG dimension parsing and pre-render pixel budget") |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.1k | [#5196](https://github.com/HKUDS/LightRAG/pull/5196 "fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics") · [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") · [#5183](https://github.com/HKUDS/LightRAG/pull/5183 "fix(parser): flatten line breaks in MinerU HTML tables") · [#5177](https://github.com/HKUDS/LightRAG/pull/5177 "fix(parser): guard SVG dimension parsing and pre-render pixel budget") |
 | [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.5k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★33.9k | [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.0k | [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
 
 <details>
-<summary>查看全部 12 条 PR 完整明细</summary>
+<summary>查看全部 13 条 PR 完整明细</summary>
 
 - `2026-12-13` **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348) — fix(session): scan all project transcripts for named project filters in friction reports
+- `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5196](https://github.com/HKUDS/LightRAG/pull/5196) — fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics
 - `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5186](https://github.com/HKUDS/LightRAG/pull/5186) — fix(zhipu): reject reasoning-only completions when enable_cot=True
 - `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5183](https://github.com/HKUDS/LightRAG/pull/5183) — fix(parser): flatten line breaks in MinerU HTML tables
 - `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5177](https://github.com/HKUDS/LightRAG/pull/5177) — fix(parser): guard SVG dimension parsing and pre-render pixel budget
