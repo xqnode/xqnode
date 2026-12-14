@@ -254,7 +254,11 @@ def update_readme(readme_path: Path, rendered: str) -> bool:
     )
     if not pattern.search(original):
         raise RuntimeError(f"Markers {START_MARKER} ... {END_MARKER} not found in {readme_path}")
-    updated = pattern.sub(rf"\1\n{rendered}\n\2", original, count=1)
+    updated = pattern.sub(
+        lambda match: f"{match.group(1)}\n{rendered}\n{match.group(2)}",
+        original,
+        count=1,
+    )
     if updated == original:
         return False
     readme_path.write_text(updated, encoding="utf-8", newline="\n")
