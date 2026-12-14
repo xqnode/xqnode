@@ -25,7 +25,7 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **9** 个外部开源项目合入 **18** 个 PR：
+已向 **10** 个外部开源项目合入 **19** 个 PR：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
@@ -38,14 +38,16 @@
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★33.9k | [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★12.9k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.0k | [#1070](https://github.com/NVIDIA/SkillEvaluator/pull/1070 "fix(tier1): scan TypeScript files for invisible Unicode characters") · [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
+| [TanStack/ai](https://github.com/TanStack/ai) | ★3.4k | [#2478](https://github.com/TanStack/ai/pull/2478 "fix(ai-durable-stream): do not retry read(&#x27;now&#x27;) before the first control offset") |
 
 <details>
-<summary>查看全部 18 条 PR 完整明细</summary>
+<summary>查看全部 19 条 PR 完整明细</summary>
 
 - `2026-12-14` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4354](https://github.com/zhayujie/CowAgent/pull/4354) — fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index
 - `2026-12-14` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#744](https://github.com/CursorTouch/Windows-MCP/pull/744) — fix(watchdog): actually wait between degraded UIA rebuilds
 - `2026-12-14` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#743](https://github.com/CursorTouch/Windows-MCP/pull/743) — fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output
 - `2026-12-14` **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** [#1070](https://github.com/NVIDIA/SkillEvaluator/pull/1070) — fix(tier1): scan TypeScript files for invisible Unicode characters
+- `2026-12-14` **[TanStack/ai](https://github.com/TanStack/ai)** [#2478](https://github.com/TanStack/ai/pull/2478) — fix(ai-durable-stream): do not retry read('now') before the first control offset
 - `2026-12-13` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4352](https://github.com/zhayujie/CowAgent/pull/4352) — fix(models): close Claude and Gemini streaming responses on every exit
 - `2026-12-13` **[Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348) — fix(session): scan all project transcripts for named project filters in friction reports
 - `2026-12-13` **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)** [#5196](https://github.com/HKUDS/LightRAG/pull/5196) — fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics
