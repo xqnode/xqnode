@@ -21,7 +21,7 @@ from typing import Any
 GRAPHQL_URL = "https://api.github.com/graphql"
 START_MARKER = "<!-- OSS-PRS:START -->"
 END_MARKER = "<!-- OSS-PRS:END -->"
-DEFAULT_MAX_REPOS = 10
+DEFAULT_MAX_REPOS = 15
 DEFAULT_MAX_PRS_PER_REPO = 4
 
 SEARCH_QUERY = """

@@ -25,25 +25,28 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **10** 个外部开源项目合入 **19** 个 PR：
+已向 **11** 个外部开源项目合入 **21** 个 PR：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.4k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
-| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.4k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.5k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.5k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4354](https://github.com/zhayujie/CowAgent/pull/4354 "fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index") · [#4352](https://github.com/zhayujie/CowAgent/pull/4352 "fix(models): close Claude and Gemini streaming responses on every exit") · [#4331](https://github.com/zhayujie/CowAgent/pull/4331 "fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config") · [#4330](https://github.com/zhayujie/CowAgent/pull/4330 "fix(skills): reject skill names resolving to the skills root") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.4k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.2k | [#5196](https://github.com/HKUDS/LightRAG/pull/5196 "fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics") · [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") · [#5183](https://github.com/HKUDS/LightRAG/pull/5183 "fix(parser): flatten line breaks in MinerU HTML tables") · [#5177](https://github.com/HKUDS/LightRAG/pull/5177 "fix(parser): guard SVG dimension parsing and pre-render pixel budget") |
-| [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.5k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
+| [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.6k | [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
+| [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | ★36.4k | [#1686](https://github.com/NandhaKishorM/laya/pull/1686 "fix(ts): avoid argument spread overflow in encodeWithData") · [#1685](https://github.com/NandhaKishorM/laya/pull/1685 "fix(agno): forward task and lang_guess to remote decisions") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★33.9k | [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★12.9k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.0k | [#1070](https://github.com/NVIDIA/SkillEvaluator/pull/1070 "fix(tier1): scan TypeScript files for invisible Unicode characters") · [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
 | [TanStack/ai](https://github.com/TanStack/ai) | ★3.4k | [#2478](https://github.com/TanStack/ai/pull/2478 "fix(ai-durable-stream): do not retry read(&#x27;now&#x27;) before the first control offset") |
 
 <details>
-<summary>查看全部 19 条 PR 完整明细</summary>
+<summary>查看全部 21 条 PR 完整明细</summary>
 
 - `2026-12-14` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4354](https://github.com/zhayujie/CowAgent/pull/4354) — fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index
+- `2026-12-14` **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** [#1686](https://github.com/NandhaKishorM/laya/pull/1686) — fix(ts): avoid argument spread overflow in encodeWithData
+- `2026-12-14` **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** [#1685](https://github.com/NandhaKishorM/laya/pull/1685) — fix(agno): forward task and lang_guess to remote decisions
 - `2026-12-14` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#744](https://github.com/CursorTouch/Windows-MCP/pull/744) — fix(watchdog): actually wait between degraded UIA rebuilds
 - `2026-12-14` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#743](https://github.com/CursorTouch/Windows-MCP/pull/743) — fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output
 - `2026-12-14` **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** [#1070](https://github.com/NVIDIA/SkillEvaluator/pull/1070) — fix(tier1): scan TypeScript files for invisible Unicode characters

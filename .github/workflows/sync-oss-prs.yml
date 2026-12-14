@@ -26,6 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: xqnode
           MIN_STARS: "0"
+          MAX_REPOS: "15"
         run: python scripts/sync_oss_prs.py
 
       - name: Commit and push if README changed
