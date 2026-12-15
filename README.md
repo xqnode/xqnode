@@ -25,11 +25,11 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **11** 个外部开源项目合入 **21** 个 PR：
+已向 **12** 个外部开源项目合入 **25** 个 PR：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.5k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★88.6k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.5k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.3k | [#4354](https://github.com/zhayujie/CowAgent/pull/4354 "fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index") · [#4352](https://github.com/zhayujie/CowAgent/pull/4352 "fix(models): close Claude and Gemini streaming responses on every exit") · [#4331](https://github.com/zhayujie/CowAgent/pull/4331 "fix(vision): route OpenAICompatibleBot.call_vision through _get_http_client and fix LinkAIBot config") · [#4330](https://github.com/zhayujie/CowAgent/pull/4330 "fix(skills): reject skill names resolving to the skills root") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.4k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
@@ -38,12 +38,17 @@
 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | ★36.4k | [#1686](https://github.com/NandhaKishorM/laya/pull/1686 "fix(ts): avoid argument spread overflow in encodeWithData") · [#1685](https://github.com/NandhaKishorM/laya/pull/1685 "fix(agno): forward task and lang_guess to remote decisions") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★33.9k | [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★12.9k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
+| [KKKKhazix/agent&#8209;autoloop](https://github.com/KKKKhazix/agent-autoloop) | ★7.4k | [#530](https://github.com/KKKKhazix/agent-autoloop/pull/530 "fix(status): count stopped retries with unreported usage") · [#529](https://github.com/KKKKhazix/agent-autoloop/pull/529 "fix(protocol): count started fields in Unicode code points") |
 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.0k | [#1070](https://github.com/NVIDIA/SkillEvaluator/pull/1070 "fix(tier1): scan TypeScript files for invisible Unicode characters") · [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
-| [TanStack/ai](https://github.com/TanStack/ai) | ★3.4k | [#2478](https://github.com/TanStack/ai/pull/2478 "fix(ai-durable-stream): do not retry read(&#x27;now&#x27;) before the first control offset") |
+| [TanStack/ai](https://github.com/TanStack/ai) | ★3.4k | [#2491](https://github.com/TanStack/ai/pull/2491 "fix(ai-grok-build): emit cumulative assistant text on streaming-json content chunks") · [#2475](https://github.com/TanStack/ai/pull/2475 "fix(ai-vercel-compat): preserve reasoning providerMetadata from start and delta chunks") · [#2478](https://github.com/TanStack/ai/pull/2478 "fix(ai-durable-stream): do not retry read(&#x27;now&#x27;) before the first control offset") |
 
 <details>
-<summary>查看全部 21 条 PR 完整明细</summary>
+<summary>查看全部 25 条 PR 完整明细</summary>
 
+- `2026-12-15` **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** [#530](https://github.com/KKKKhazix/agent-autoloop/pull/530) — fix(status): count stopped retries with unreported usage
+- `2026-12-15` **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** [#529](https://github.com/KKKKhazix/agent-autoloop/pull/529) — fix(protocol): count started fields in Unicode code points
+- `2026-12-15` **[TanStack/ai](https://github.com/TanStack/ai)** [#2491](https://github.com/TanStack/ai/pull/2491) — fix(ai-grok-build): emit cumulative assistant text on streaming-json content chunks
+- `2026-12-15` **[TanStack/ai](https://github.com/TanStack/ai)** [#2475](https://github.com/TanStack/ai/pull/2475) — fix(ai-vercel-compat): preserve reasoning providerMetadata from start and delta chunks
 - `2026-12-14` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4354](https://github.com/zhayujie/CowAgent/pull/4354) — fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index
 - `2026-12-14` **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** [#1686](https://github.com/NandhaKishorM/laya/pull/1686) — fix(ts): avoid argument spread overflow in encodeWithData
 - `2026-12-14` **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** [#1685](https://github.com/NandhaKishorM/laya/pull/1685) — fix(agno): forward task and lang_guess to remote decisions
