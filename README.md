@@ -11,7 +11,8 @@
 - **企业级实战项目**：
   - **[电商数据分析 Agent 系统](https://ai.codenice.cn/courses/ecom-analysis-agent)**：LangGraph 多 Agent · SQLGlot AST 受约束 NL2SQL · 多模态 RAG · `interrupt()` 人工确认与幂等写库 · 全链路评测
   - **[智能供应链协同 Agent 平台](https://ai.codenice.cn/courses/supply-chain-agent)**：多模态单据解析 · LangGraph 跨时间长任务断点续跑 · 崩溃恢复与并发防重 · 权限隔离 MCP · 量化评测与降本
-  - **[企业级 AI 知识库平台](https://ai.codenice.cn/courses/anchorkb)**：Hybrid RAG + GraphRAG + LLM Wiki + Agentic RAG · PDF 原页坐标溯源 · SQL 级权限硬隔离 · 四档消融评测与实时遥测
+  - **[企业级 AI 知识库平台 AnchorKB](https://ai.codenice.cn/courses/anchorkb)**：混合检索 + GraphRAG + LLM Wiki + Agentic RAG · PDF 原页坐标溯源 · SQL 级权限硬隔离 · 量化评测与实时遥测
+  - **[企业级 AI 网关平台 AegisGate](https://ai.codenice.cn/courses/ai-gateway)**：多模型路由与故障切备 · 流式在途名额公平调度 · PostgreSQL 跨进程预算账本 · 双层语义缓存与容量压测
 
 ## 开源 Agent Skills
 
@@ -25,29 +26,30 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **18** 个外部开源项目合入 **43** 个 PR（下表展示 Star 前 15 项目）：
+已向 **19** 个外部开源项目合入 **44** 个 PR（下表展示 Star 前 15 项目）：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
-| [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★162.8k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★89.7k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★162.9k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★89.8k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.7k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.4k | [#4380](https://github.com/zhayujie/CowAgent/pull/4380 "fix(assets): ignore headings inside fenced code blocks in sort_sections") · [#4379](https://github.com/zhayujie/CowAgent/pull/4379 "fix(modelscope): close streaming responses on every exit and stop at [DONE]") · [#4354](https://github.com/zhayujie/CowAgent/pull/4354 "fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index") · [#4352](https://github.com/zhayujie/CowAgent/pull/4352 "fix(models): close Claude and Gemini streaming responses on every exit") 等 6 个 |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.4k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.2k | [#5252](https://github.com/HKUDS/LightRAG/pull/5252 "fix(gemini): mark token-limit stops on streamed answers") · [#5251](https://github.com/HKUDS/LightRAG/pull/5251 "fix(openai_responses): mark token-limit stops on streamed answers") · [#5196](https://github.com/HKUDS/LightRAG/pull/5196 "fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics") · [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") 等 6 个 |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.3k | [#5252](https://github.com/HKUDS/LightRAG/pull/5252 "fix(gemini): mark token-limit stops on streamed answers") · [#5251](https://github.com/HKUDS/LightRAG/pull/5251 "fix(openai_responses): mark token-limit stops on streamed answers") · [#5196](https://github.com/HKUDS/LightRAG/pull/5196 "fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics") · [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") 等 6 个 |
 | [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★37.8k | [#4737](https://github.com/agentscope-ai/agentscope/pull/4737 "fix(workspace): bypass proxy env vars in loopback gateway shim") · [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | ★36.5k | [#1686](https://github.com/NandhaKishorM/laya/pull/1686 "fix(ts): avoid argument spread overflow in encodeWithData") · [#1685](https://github.com/NandhaKishorM/laya/pull/1685 "fix(agno): forward task and lang_guess to remote decisions") |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★34.0k | [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | ★33.7k | [#3050](https://github.com/jackwener/OpenCLI/pull/3050 "fix(weibo): scope publish upload, text, and submit to the active compose modal") |
 | [HKUDS/RAG&#8209;Anything](https://github.com/HKUDS/RAG-Anything) | ★25.7k | [#550](https://github.com/HKUDS/RAG-Anything/pull/550 "fix(token-budget): handle HTML row-header th cells and non-HTML table placeholders") · [#549](https://github.com/HKUDS/RAG-Anything/pull/549 "fix(video): preserve ASR model resolution in lazy audio_processor") |
+| [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | ★16.9k | [#418](https://github.com/HKUDS/DeepCode/pull/418 "fix(sessions): recognize persisted context notes when resuming a session") |
 | [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.1k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
 | [zhukunpenglinyutong/jetbrains&#8209;cc&#8209;gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | ★8.1k | [#2183](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2183 "fix(webview): preserve plus signs in file navigation paths") · [#2182](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2182 "fix(claude): keep confirmed incremental streams from flipping to snapshot mode") |
-| [KKKKhazix/agent&#8209;autoloop](https://github.com/KKKKhazix/agent-autoloop) | ★7.5k | [#576](https://github.com/KKKKhazix/agent-autoloop/pull/576 "fix(http): reject empty or malformed card-link choice values") · [#575](https://github.com/KKKKhazix/agent-autoloop/pull/575 "fix(why): keep parent finish receipts out of child run timelines") · [#530](https://github.com/KKKKhazix/agent-autoloop/pull/530 "fix(status): count stopped retries with unreported usage") · [#529](https://github.com/KKKKhazix/agent-autoloop/pull/529 "fix(protocol): count started fields in Unicode code points") |
-| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | ★5.1k | [#1070](https://github.com/NVIDIA/SkillEvaluator/pull/1070 "fix(tier1): scan TypeScript files for invisible Unicode characters") · [#1071](https://github.com/NVIDIA/SkillEvaluator/pull/1071 "fix(security): collapse internal whitespace in shell allow-rule risk checks") |
+| [KKKKhazix/agent&#8209;autoloop](https://github.com/KKKKhazix/agent-autoloop) | ★7.6k | [#576](https://github.com/KKKKhazix/agent-autoloop/pull/576 "fix(http): reject empty or malformed card-link choice values") · [#575](https://github.com/KKKKhazix/agent-autoloop/pull/575 "fix(why): keep parent finish receipts out of child run timelines") · [#530](https://github.com/KKKKhazix/agent-autoloop/pull/530 "fix(status): count stopped retries with unreported usage") · [#529](https://github.com/KKKKhazix/agent-autoloop/pull/529 "fix(protocol): count started fields in Unicode code points") |
 
 <details>
-<summary>查看全部 18 个项目 / 43 条 PR 完整明细</summary>
+<summary>查看全部 19 个项目 / 44 条 PR 完整明细</summary>
 
+- `2026-12-21` **[HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)** [#418](https://github.com/HKUDS/DeepCode/pull/418) — fix(sessions): recognize persisted context notes when resuming a session
 - `2026-12-20` **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** [#3050](https://github.com/jackwener/OpenCLI/pull/3050) — fix(weibo): scope publish upload, text, and submit to the active compose modal
 - `2026-12-19` **[chandra447/pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory)** [#333](https://github.com/chandra447/pi-hermes-memory/pull/333) — fix(standing): tighten /memory-pin subcommand parsing and budget/comment validation
 - `2026-12-18` **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** [#10636](https://github.com/farion1231/cc-switch/pull/10636) — fix(toml): preserve valid TOML strings with adjacent smart quotes
