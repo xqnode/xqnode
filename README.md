@@ -26,12 +26,12 @@
 ## 开源贡献
 
 <!-- OSS-PRS:START -->
-已向 **19** 个外部开源项目合入 **44** 个 PR（下表展示 Star 前 15 项目）：
+已向 **19** 个外部开源项目合入 **45** 个 PR（下表展示 Star 前 15 项目）：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
-| [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★163.1k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★90.0k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★163.3k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★90.2k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.7k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.5k | [#4380](https://github.com/zhayujie/CowAgent/pull/4380 "fix(assets): ignore headings inside fenced code blocks in sort_sections") · [#4379](https://github.com/zhayujie/CowAgent/pull/4379 "fix(modelscope): close streaming responses on every exit and stop at [DONE]") · [#4354](https://github.com/zhayujie/CowAgent/pull/4354 "fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index") · [#4352](https://github.com/zhayujie/CowAgent/pull/4352 "fix(models): close Claude and Gemini streaming responses on every exit") 等 6 个 |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.4k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
@@ -42,13 +42,14 @@
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | ★33.7k | [#3050](https://github.com/jackwener/OpenCLI/pull/3050 "fix(weibo): scope publish upload, text, and submit to the active compose modal") |
 | [HKUDS/RAG&#8209;Anything](https://github.com/HKUDS/RAG-Anything) | ★25.8k | [#550](https://github.com/HKUDS/RAG-Anything/pull/550 "fix(token-budget): handle HTML row-header th cells and non-HTML table placeholders") · [#549](https://github.com/HKUDS/RAG-Anything/pull/549 "fix(video): preserve ASR model resolution in lazy audio_processor") |
 | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | ★16.9k | [#418](https://github.com/HKUDS/DeepCode/pull/418 "fix(sessions): recognize persisted context notes when resuming a session") |
-| [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.1k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
+| [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.2k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
 | [zhukunpenglinyutong/jetbrains&#8209;cc&#8209;gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | ★8.1k | [#2183](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2183 "fix(webview): preserve plus signs in file navigation paths") · [#2182](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2182 "fix(claude): keep confirmed incremental streams from flipping to snapshot mode") |
 | [KKKKhazix/agent&#8209;autoloop](https://github.com/KKKKhazix/agent-autoloop) | ★7.6k | [#576](https://github.com/KKKKhazix/agent-autoloop/pull/576 "fix(http): reject empty or malformed card-link choice values") · [#575](https://github.com/KKKKhazix/agent-autoloop/pull/575 "fix(why): keep parent finish receipts out of child run timelines") · [#530](https://github.com/KKKKhazix/agent-autoloop/pull/530 "fix(status): count stopped retries with unreported usage") · [#529](https://github.com/KKKKhazix/agent-autoloop/pull/529 "fix(protocol): count started fields in Unicode code points") |
 
 <details>
-<summary>查看全部 19 个项目 / 44 条 PR 完整明细</summary>
+<summary>查看全部 19 个项目 / 45 条 PR 完整明细</summary>
 
+- `2026-12-23` **[TanStack/ai](https://github.com/TanStack/ai)** [#2531](https://github.com/TanStack/ai/pull/2531) — fix(ai-a2ui): preserve parent values when deleting missing nested paths
 - `2026-12-21` **[HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)** [#418](https://github.com/HKUDS/DeepCode/pull/418) — fix(sessions): recognize persisted context notes when resuming a session
 - `2026-12-20` **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** [#3050](https://github.com/jackwener/OpenCLI/pull/3050) — fix(weibo): scope publish upload, text, and submit to the active compose modal
 - `2026-12-19` **[chandra447/pi-hermes-memory](https://github.com/chandra447/pi-hermes-memory)** [#333](https://github.com/chandra447/pi-hermes-memory/pull/333) — fix(standing): tighten /memory-pin subcommand parsing and budget/comment validation
