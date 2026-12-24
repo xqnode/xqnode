@@ -3,7 +3,7 @@
 [返回个人主页](https://github.com/xqnode)
 
 <!-- OSS-PRS:START -->
-已向 **20** 个外部开源项目合入 **65** 个 PR（下表展示 Star 前 15 项目）：
+已向 **20** 个外部开源项目合入 **66** 个 PR（下表展示 Star 前 15 项目）：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
@@ -20,11 +20,11 @@
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | ★33.8k | [#3050](https://github.com/jackwener/OpenCLI/pull/3050 "fix(weibo): scope publish upload, text, and submit to the active compose modal") |
 | [HKUDS/RAG&#8209;Anything](https://github.com/HKUDS/RAG-Anything) | ★25.8k | [#550](https://github.com/HKUDS/RAG-Anything/pull/550 "fix(token-budget): handle HTML row-header th cells and non-HTML table placeholders") · [#549](https://github.com/HKUDS/RAG-Anything/pull/549 "fix(video): preserve ASR model resolution in lazy audio_processor") |
 | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | ★16.9k | [#418](https://github.com/HKUDS/DeepCode/pull/418 "fix(sessions): recognize persisted context notes when resuming a session") |
-| [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.2k | [#841](https://github.com/CursorTouch/Windows-MCP/pull/841 "fix(uia): register SelectionPattern2 in PatternConstructors") · [#838](https://github.com/CursorTouch/Windows-MCP/pull/838 "fix(uia): return COM BOOL directly in WindowPattern.WaitForInputIdle") · [#837](https://github.com/CursorTouch/Windows-MCP/pull/837 "fix(uia): close clipboard on all GetClipboardHtml paths and NUL-terminate SetClipboardHtml") · [#835](https://github.com/CursorTouch/Windows-MCP/pull/835 "fix(auth): do not append trailing slash to resource_metadata URL for root path") 等 11 个 |
+| [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.2k | [#843](https://github.com/CursorTouch/Windows-MCP/pull/843 "fix(tree): store ComboBox SelectionCanSelectMultipleProperty under can_select_multiple") · [#841](https://github.com/CursorTouch/Windows-MCP/pull/841 "fix(uia): register SelectionPattern2 in PatternConstructors") · [#838](https://github.com/CursorTouch/Windows-MCP/pull/838 "fix(uia): return COM BOOL directly in WindowPattern.WaitForInputIdle") · [#837](https://github.com/CursorTouch/Windows-MCP/pull/837 "fix(uia): close clipboard on all GetClipboardHtml paths and NUL-terminate SetClipboardHtml") 等 12 个 |
 | [zhukunpenglinyutong/jetbrains&#8209;cc&#8209;gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | ★8.1k | [#2183](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2183 "fix(webview): preserve plus signs in file navigation paths") · [#2182](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2182 "fix(claude): keep confirmed incremental streams from flipping to snapshot mode") |
 
 <details>
-<summary>查看全部 20 个项目 / 65 条 PR 完整明细</summary>
+<summary>查看全部 20 个项目 / 66 条 PR 完整明细</summary>
 
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7949](https://github.com/thedotmack/claude-mem/pull/7949) — fix(transcripts): advance zstd checkpoints past trailing skippable frames
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7945](https://github.com/thedotmack/claude-mem/pull/7945) — fix(hindsight): reject URL fragments and bare query/fragment delimiters
@@ -36,6 +36,7 @@
 - `2026-12-24` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4577](https://github.com/zhayujie/CowAgent/pull/4577) — fix(qianfan): do not retry reply_text with None session on vision 429/5xx errors
 - `2026-12-24` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4576](https://github.com/zhayujie/CowAgent/pull/4576) — fix(voice): split long TTS when provider segment limit is below single-request weight
 - `2026-12-24` **[Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** [#4857](https://github.com/Yeachan-Heo/oh-my-codex/pull/4857) — fix(mcp): map notepad_read working section to WORKING MEMORY heading
+- `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#843](https://github.com/CursorTouch/Windows-MCP/pull/843) — fix(tree): store ComboBox SelectionCanSelectMultipleProperty under can_select_multiple
 - `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#841](https://github.com/CursorTouch/Windows-MCP/pull/841) — fix(uia): register SelectionPattern2 in PatternConstructors
 - `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#838](https://github.com/CursorTouch/Windows-MCP/pull/838) — fix(uia): return COM BOOL directly in WindowPattern.WaitForInputIdle
 - `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#837](https://github.com/CursorTouch/Windows-MCP/pull/837) — fix(uia): close clipboard on all GetClipboardHtml paths and NUL-terminate SetClipboardHtml
