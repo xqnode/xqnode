@@ -3,12 +3,13 @@
 [返回个人主页](https://github.com/xqnode)
 
 <!-- OSS-PRS:START -->
-已向 **19** 个外部开源项目合入 **46** 个 PR（下表展示 Star 前 15 项目）：
+已向 **20** 个外部开源项目合入 **48** 个 PR（下表展示 Star 前 15 项目）：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
-| [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★163.6k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
-| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★90.3k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
+| [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★163.7k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
+| [thedotmack/claude&#8209;mem](https://github.com/thedotmack/claude-mem) | ★124.0k | [#7875](https://github.com/thedotmack/claude-mem/pull/7875 "fix(providers): require full first hextet for private IPv6 prefixes") · [#7872](https://github.com/thedotmack/claude-mem/pull/7872 "fix(hooks): exclude internal roots with trailing separators or Windows casing") |
+| [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★90.4k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.8k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.5k | [#4380](https://github.com/zhayujie/CowAgent/pull/4380 "fix(assets): ignore headings inside fenced code blocks in sort_sections") · [#4379](https://github.com/zhayujie/CowAgent/pull/4379 "fix(modelscope): close streaming responses on every exit and stop at [DONE]") · [#4354](https://github.com/zhayujie/CowAgent/pull/4354 "fix(knowledge): exclude symlinks, junctions, hidden entries, and dirs from graph and index") · [#4352](https://github.com/zhayujie/CowAgent/pull/4352 "fix(models): close Claude and Gemini streaming responses on every exit") 等 6 个 |
 | [Yeachan&#8209;Heo/oh&#8209;my&#8209;claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | ★41.4k | [#5348](https://github.com/Yeachan-Heo/oh-my-claudecode/pull/5348 "fix(session): scan all project transcripts for named project filters in friction reports") |
@@ -21,11 +22,12 @@
 | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | ★16.9k | [#418](https://github.com/HKUDS/DeepCode/pull/418 "fix(sessions): recognize persisted context notes when resuming a session") |
 | [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.2k | [#744](https://github.com/CursorTouch/Windows-MCP/pull/744 "fix(watchdog): actually wait between degraded UIA rebuilds") · [#743](https://github.com/CursorTouch/Windows-MCP/pull/743 "fix(powershell): combine escaped UTF-16 surrogate pairs in CLIXML output") |
 | [zhukunpenglinyutong/jetbrains&#8209;cc&#8209;gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | ★8.1k | [#2183](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2183 "fix(webview): preserve plus signs in file navigation paths") · [#2182](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2182 "fix(claude): keep confirmed incremental streams from flipping to snapshot mode") |
-| [KKKKhazix/agent&#8209;autoloop](https://github.com/KKKKhazix/agent-autoloop) | ★7.6k | [#576](https://github.com/KKKKhazix/agent-autoloop/pull/576 "fix(http): reject empty or malformed card-link choice values") · [#575](https://github.com/KKKKhazix/agent-autoloop/pull/575 "fix(why): keep parent finish receipts out of child run timelines") · [#530](https://github.com/KKKKhazix/agent-autoloop/pull/530 "fix(status): count stopped retries with unreported usage") · [#529](https://github.com/KKKKhazix/agent-autoloop/pull/529 "fix(protocol): count started fields in Unicode code points") |
 
 <details>
-<summary>查看全部 19 个项目 / 46 条 PR 完整明细</summary>
+<summary>查看全部 20 个项目 / 48 条 PR 完整明细</summary>
 
+- `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7875](https://github.com/thedotmack/claude-mem/pull/7875) — fix(providers): require full first hextet for private IPv6 prefixes
+- `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7872](https://github.com/thedotmack/claude-mem/pull/7872) — fix(hooks): exclude internal roots with trailing separators or Windows casing
 - `2026-12-23` **[TanStack/ai](https://github.com/TanStack/ai)** [#2532](https://github.com/TanStack/ai/pull/2532) — fix(ai-generative-ui): reject malformed inline components in createSurface
 - `2026-12-23` **[TanStack/ai](https://github.com/TanStack/ai)** [#2531](https://github.com/TanStack/ai/pull/2531) — fix(ai-a2ui): preserve parent values when deleting missing nested paths
 - `2026-12-21` **[HKUDS/DeepCode](https://github.com/HKUDS/DeepCode)** [#418](https://github.com/HKUDS/DeepCode/pull/418) — fix(sessions): recognize persisted context notes when resuming a session
