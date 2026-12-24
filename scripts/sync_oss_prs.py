@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync merged external public GitHub PRs into README.md via GitHub GraphQL API.
+"""Sync merged external public GitHub PRs into OSS-PRS.md via GitHub GraphQL API.
 
 Zero external dependencies (Python 3.10+ stdlib only).
 Uses GITHUB_TOKEN in GitHub Actions, or falls back to `gh auth token` locally.
@@ -270,7 +270,7 @@ def main() -> int:
     min_stars = int(os.environ.get("MIN_STARS", "0"))
     max_repos = int(os.environ.get("MAX_REPOS", str(DEFAULT_MAX_REPOS)))
     max_prs_per_repo = int(os.environ.get("MAX_PRS_PER_REPO", str(DEFAULT_MAX_PRS_PER_REPO)))
-    readme_path = Path(os.environ.get("README_PATH", "README.md"))
+    readme_path = Path(os.environ.get("README_PATH", "OSS-PRS.md"))
 
     token = get_token()
     prs = fetch_merged_external_prs(username=username, token=token, min_stars=min_stars)

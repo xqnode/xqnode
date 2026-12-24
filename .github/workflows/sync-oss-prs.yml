@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync external merged PRs into README.md
+      - name: Sync external merged PRs into OSS-PRS.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: xqnode
@@ -29,14 +29,14 @@ jobs:
           MAX_REPOS: "15"
         run: python scripts/sync_oss_prs.py
 
-      - name: Commit and push if README changed
+      - name: Commit and push if contribution archive changed
         run: |
-          if git diff --quiet README.md; then
-            echo "No changes to README.md."
+          if git diff --quiet OSS-PRS.md; then
+            echo "No changes to OSS-PRS.md."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add OSS-PRS.md
           git commit -m "chore(profile): sync merged external OSS PRs"
           git push
