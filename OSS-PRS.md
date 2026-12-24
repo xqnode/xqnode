@@ -3,12 +3,12 @@
 [返回个人主页](https://github.com/xqnode)
 
 <!-- OSS-PRS:START -->
-已向 **20** 个外部开源项目合入 **59** 个 PR（下表展示 Star 前 15 项目）：
+已向 **20** 个外部开源项目合入 **60** 个 PR（下表展示 Star 前 15 项目）：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
 | [farion1231/cc&#8209;switch](https://github.com/farion1231/cc-switch) | ★163.7k | [#10636](https://github.com/farion1231/cc-switch/pull/10636 "fix(toml): preserve valid TOML strings with adjacent smart quotes") |
-| [thedotmack/claude&#8209;mem](https://github.com/thedotmack/claude-mem) | ★124.0k | [#7943](https://github.com/thedotmack/claude-mem/pull/7943 "fix(worker): strictly parse origin and host URLs in origin-policy") · [#7928](https://github.com/thedotmack/claude-mem/pull/7928 "fix(rules): pair quote delimiters when matching file paths in prompts") · [#7927](https://github.com/thedotmack/claude-mem/pull/7927 "fix(sync): reject bare query and fragment delimiters in Cloud Sync hub URLs") · [#7875](https://github.com/thedotmack/claude-mem/pull/7875 "fix(providers): require full first hextet for private IPv6 prefixes") 等 5 个 |
+| [thedotmack/claude&#8209;mem](https://github.com/thedotmack/claude-mem) | ★124.0k | [#7945](https://github.com/thedotmack/claude-mem/pull/7945 "fix(hindsight): reject URL fragments and bare query/fragment delimiters") · [#7943](https://github.com/thedotmack/claude-mem/pull/7943 "fix(worker): strictly parse origin and host URLs in origin-policy") · [#7928](https://github.com/thedotmack/claude-mem/pull/7928 "fix(rules): pair quote delimiters when matching file paths in prompts") · [#7927](https://github.com/thedotmack/claude-mem/pull/7927 "fix(sync): reject bare query and fragment delimiters in Cloud Sync hub URLs") 等 6 个 |
 | [career&#8209;ops&#8209;hq/career&#8209;ops](https://github.com/career-ops-hq/career-ops) | ★90.4k | [#8721](https://github.com/career-ops-hq/career-ops/pull/8721 "fix(hired-wall-build): prevent story double-escaping on rebuild and CRLF ledger loss") |
 | [bytedance/deer&#8209;flow](https://github.com/bytedance/deer-flow) | ★86.8k | [#8983](https://github.com/bytedance/deer-flow/pull/8983 "fix(wizard): route MiniMax presets through PatchedChatMiniMax") · [#8966](https://github.com/bytedance/deer-flow/pull/8966 "fix(models): strip GPT-6 sampling params on all official OpenAI routes") |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ★48.5k | [#4577](https://github.com/zhayujie/CowAgent/pull/4577 "fix(qianfan): do not retry reply_text with None session on vision 429/5xx errors") · [#4576](https://github.com/zhayujie/CowAgent/pull/4576 "fix(voice): split long TTS when provider segment limit is below single-request weight") · [#4380](https://github.com/zhayujie/CowAgent/pull/4380 "fix(assets): ignore headings inside fenced code blocks in sort_sections") · [#4379](https://github.com/zhayujie/CowAgent/pull/4379 "fix(modelscope): close streaming responses on every exit and stop at [DONE]") 等 8 个 |
@@ -24,8 +24,9 @@
 | [zhukunpenglinyutong/jetbrains&#8209;cc&#8209;gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | ★8.1k | [#2183](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2183 "fix(webview): preserve plus signs in file navigation paths") · [#2182](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2182 "fix(claude): keep confirmed incremental streams from flipping to snapshot mode") |
 
 <details>
-<summary>查看全部 20 个项目 / 59 条 PR 完整明细</summary>
+<summary>查看全部 20 个项目 / 60 条 PR 完整明细</summary>
 
+- `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7945](https://github.com/thedotmack/claude-mem/pull/7945) — fix(hindsight): reject URL fragments and bare query/fragment delimiters
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7943](https://github.com/thedotmack/claude-mem/pull/7943) — fix(worker): strictly parse origin and host URLs in origin-policy
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7928](https://github.com/thedotmack/claude-mem/pull/7928) — fix(rules): pair quote delimiters when matching file paths in prompts
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7927](https://github.com/thedotmack/claude-mem/pull/7927) — fix(sync): reject bare query and fragment delimiters in Cloud Sync hub URLs
