@@ -3,7 +3,7 @@
 [返回个人主页](https://github.com/xqnode)
 
 <!-- OSS-PRS:START -->
-已向 **20** 个外部开源项目合入 **66** 个 PR（下表展示 Star 前 15 项目）：
+已向 **20** 个外部开源项目合入 **69** 个 PR（下表展示 Star 前 15 项目）：
 
 | 开源项目 | Star | 已合入 PR |
 | :--- | ---: | :--- |
@@ -16,15 +16,15 @@
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | ★41.3k | [#5252](https://github.com/HKUDS/LightRAG/pull/5252 "fix(gemini): mark token-limit stops on streamed answers") · [#5251](https://github.com/HKUDS/LightRAG/pull/5251 "fix(openai_responses): mark token-limit stops on streamed answers") · [#5196](https://github.com/HKUDS/LightRAG/pull/5196 "fix(api): close upstream LLM streams on disconnect and preserve cancellation semantics") · [#5186](https://github.com/HKUDS/LightRAG/pull/5186 "fix(zhipu): reject reasoning-only completions when enable_cot=True") 等 6 个 |
 | [agentscope&#8209;ai/agentscope](https://github.com/agentscope-ai/agentscope) | ★38.0k | [#4737](https://github.com/agentscope-ai/agentscope/pull/4737 "fix(workspace): bypass proxy env vars in loopback gateway shim") · [#4560](https://github.com/agentscope-ai/agentscope/pull/4560 "fix(tracing): identify minimax provider from openai-compatible base_url") |
 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | ★36.5k | [#1686](https://github.com/NandhaKishorM/laya/pull/1686 "fix(ts): avoid argument spread overflow in encodeWithData") · [#1685](https://github.com/NandhaKishorM/laya/pull/1685 "fix(agno): forward task and lang_guess to remote decisions") |
-| [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★34.0k | [#4857](https://github.com/Yeachan-Heo/oh-my-codex/pull/4857 "fix(mcp): map notepad_read working section to WORKING MEMORY heading") · [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
+| [Yeachan&#8209;Heo/oh&#8209;my&#8209;codex](https://github.com/Yeachan-Heo/oh-my-codex) | ★34.0k | [#4866](https://github.com/Yeachan-Heo/oh-my-codex/pull/4866 "fix(agents): escape backslashes and control chars in generated agent TOML") · [#4857](https://github.com/Yeachan-Heo/oh-my-codex/pull/4857 "fix(mcp): map notepad_read working section to WORKING MEMORY heading") · [#4466](https://github.com/Yeachan-Heo/oh-my-codex/pull/4466 "fix(runtime): do not leak stale lifecycle_outcome into active run-state") |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | ★33.8k | [#3050](https://github.com/jackwener/OpenCLI/pull/3050 "fix(weibo): scope publish upload, text, and submit to the active compose modal") |
 | [HKUDS/RAG&#8209;Anything](https://github.com/HKUDS/RAG-Anything) | ★25.8k | [#550](https://github.com/HKUDS/RAG-Anything/pull/550 "fix(token-budget): handle HTML row-header th cells and non-HTML table placeholders") · [#549](https://github.com/HKUDS/RAG-Anything/pull/549 "fix(video): preserve ASR model resolution in lazy audio_processor") |
 | [HKUDS/DeepCode](https://github.com/HKUDS/DeepCode) | ★16.9k | [#418](https://github.com/HKUDS/DeepCode/pull/418 "fix(sessions): recognize persisted context notes when resuming a session") |
-| [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.2k | [#843](https://github.com/CursorTouch/Windows-MCP/pull/843 "fix(tree): store ComboBox SelectionCanSelectMultipleProperty under can_select_multiple") · [#841](https://github.com/CursorTouch/Windows-MCP/pull/841 "fix(uia): register SelectionPattern2 in PatternConstructors") · [#838](https://github.com/CursorTouch/Windows-MCP/pull/838 "fix(uia): return COM BOOL directly in WindowPattern.WaitForInputIdle") · [#837](https://github.com/CursorTouch/Windows-MCP/pull/837 "fix(uia): close clipboard on all GetClipboardHtml paths and NUL-terminate SetClipboardHtml") 等 12 个 |
+| [CursorTouch/Windows&#8209;MCP](https://github.com/CursorTouch/Windows-MCP) | ★13.2k | [#846](https://github.com/CursorTouch/Windows-MCP/pull/846 "fix(uia): guard Control.DoubleClick when MoveCursorToInnerPos returns None") · [#844](https://github.com/CursorTouch/Windows-MCP/pull/844 "fix(uia): guard clipboard handles and close clipboard on all text/format paths") · [#843](https://github.com/CursorTouch/Windows-MCP/pull/843 "fix(tree): store ComboBox SelectionCanSelectMultipleProperty under can_select_multiple") · [#841](https://github.com/CursorTouch/Windows-MCP/pull/841 "fix(uia): register SelectionPattern2 in PatternConstructors") 等 14 个 |
 | [zhukunpenglinyutong/jetbrains&#8209;cc&#8209;gui](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui) | ★8.1k | [#2183](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2183 "fix(webview): preserve plus signs in file navigation paths") · [#2182](https://github.com/zhukunpenglinyutong/jetbrains-cc-gui/pull/2182 "fix(claude): keep confirmed incremental streams from flipping to snapshot mode") |
 
 <details>
-<summary>查看全部 20 个项目 / 66 条 PR 完整明细</summary>
+<summary>查看全部 20 个项目 / 69 条 PR 完整明细</summary>
 
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7949](https://github.com/thedotmack/claude-mem/pull/7949) — fix(transcripts): advance zstd checkpoints past trailing skippable frames
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7945](https://github.com/thedotmack/claude-mem/pull/7945) — fix(hindsight): reject URL fragments and bare query/fragment delimiters
@@ -35,7 +35,10 @@
 - `2026-12-24` **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** [#7872](https://github.com/thedotmack/claude-mem/pull/7872) — fix(hooks): exclude internal roots with trailing separators or Windows casing
 - `2026-12-24` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4577](https://github.com/zhayujie/CowAgent/pull/4577) — fix(qianfan): do not retry reply_text with None session on vision 429/5xx errors
 - `2026-12-24` **[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)** [#4576](https://github.com/zhayujie/CowAgent/pull/4576) — fix(voice): split long TTS when provider segment limit is below single-request weight
+- `2026-12-24` **[Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** [#4866](https://github.com/Yeachan-Heo/oh-my-codex/pull/4866) — fix(agents): escape backslashes and control chars in generated agent TOML
 - `2026-12-24` **[Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** [#4857](https://github.com/Yeachan-Heo/oh-my-codex/pull/4857) — fix(mcp): map notepad_read working section to WORKING MEMORY heading
+- `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#846](https://github.com/CursorTouch/Windows-MCP/pull/846) — fix(uia): guard Control.DoubleClick when MoveCursorToInnerPos returns None
+- `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#844](https://github.com/CursorTouch/Windows-MCP/pull/844) — fix(uia): guard clipboard handles and close clipboard on all text/format paths
 - `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#843](https://github.com/CursorTouch/Windows-MCP/pull/843) — fix(tree): store ComboBox SelectionCanSelectMultipleProperty under can_select_multiple
 - `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#841](https://github.com/CursorTouch/Windows-MCP/pull/841) — fix(uia): register SelectionPattern2 in PatternConstructors
 - `2026-12-24` **[CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** [#838](https://github.com/CursorTouch/Windows-MCP/pull/838) — fix(uia): return COM BOOL directly in WindowPattern.WaitForInputIdle
