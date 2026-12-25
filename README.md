@@ -2,7 +2,7 @@
 
 我做 AI 应用开发，也在 [B 站](https://space.bilibili.com/402779077) 分享 Agent 和 RAG 项目的开发过程。
 
-长期维护中文开源主力仓 [**AI Agent & RAG 实战与面试指南（ai-agent-handbook）**](https://github.com/xqnode/ai-agent-handbook)：包含 [12 模块生产级架构图鉴](https://github.com/xqnode/ai-agent-handbook/blob/main/diagrams/system-design-12-modules/README.md)、[简历红黑逐行改写](https://github.com/xqnode/ai-agent-handbook/blob/main/diagrams/resume-rewrite/README.md)、2 套免 Key 3 分钟可跑的代码模板，以及从真实开源 PR 提炼的防坑代码片段。
+长期维护中文开源主力仓 [**AI Agent 应用开发体系大全（ai-agent-handbook）**](https://github.com/xqnode/ai-agent-handbook)：包含 [12 模块生产级架构图鉴](https://github.com/xqnode/ai-agent-handbook/blob/main/diagrams/system-design-12-modules/README.md)、[简历红黑逐行改写](https://github.com/xqnode/ai-agent-handbook/blob/main/diagrams/resume-rewrite/README.md)、2 套免 Key 3 分钟可跑的代码模板，以及从真实开源 PR 提炼的防坑代码片段。
 
 ## 开源贡献
 
